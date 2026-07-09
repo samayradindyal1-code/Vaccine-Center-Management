@@ -40,4 +40,3 @@ This project helped me understand:
 
 ## 👩‍💻 Author
 **Samayra**
-⭐ If you found this project helpful, don't forget to give it a Star!
